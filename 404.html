@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - 页面未找到 | 南京农业大学</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'njau-green': '#006633',
+                        'njau-gold': '#FFCC33',
+                        'njau-dark': '#333333',
+                        'njau-light': '#F5F5F5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 3s infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .bg-pattern {
+                background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23006633' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            }
+        }
+        
+        /* 自定义样式 */
+        body {
+            overflow-x: hidden;
+        }
+        
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+        
+        .njau-logo {
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+            transition: transform 0.3s ease;
+        }
+        
+        .njau-logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .btn-njau {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-njau:after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s ease, height 0.6s ease;
+        }
+        
+        .btn-njau:hover:after {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #006633;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-white bg-pattern min-h-screen flex flex-col items-center justify-center p-4">
+    <!-- 粒子背景 -->
+    <div id="particles-js"></div>
+    
+    <!-- 页面内容 -->
+    <div class="container mx-auto max-w-4xl text-center">
+        <!-- 校徽 -->
+        <div class="mb-8 animate-float">
+            <img src="njau.png" alt="南京农业大学校徽" class="njau-logo w-48 h-auto mx-auto">
+        </div>
+        
+        <!-- 错误信息 -->
+        <div class="mb-10">
+            <h1 class="text-9xl font-bold text-njau-green mb-4">404</h1>
+            <p class="text-2xl text-njau-dark mb-6">页面已经被陈利根拿走了，页面未找到</p>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                抱歉，您访问的页面不存在或已被移除。可能是链接有误或页面已更新，请尝试以下操作：
+            </p>
+        </div>
+        
+        <!-- 导航链接 -->
+        <div class="mb-10">
+            <h3 class="text-xl font-semibold text-njau-dark mb-6">快速导航</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="https://www.njau.edu.cn/" class="nav-link flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-njau-light">
+                    <i class="fa fa-home text-2xl text-njau-green mb-2"></i>
+                    <span class="text-gray-800">学校首页</span>
+                </a>
+                <a href="https://jwc.njau.edu.cn/" class="nav-link flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-njau-light">
+                    <i class="fa fa-graduation-cap text-2xl text-njau-green mb-2"></i>
+                    <span class="text-gray-800">教务处</span>
+                </a>
+                <a href="https://library.njau.edu.cn/" class="nav-link flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-njau-light">
+                    <i class="fa fa-book text-2xl text-njau-green mb-2"></i>
+                    <span class="text-gray-800">图书馆</span>
+                </a>
+                <a href="https://www.njau.edu.cn/xxgk/yxsz.htm" class="nav-link flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-njau-light">
+                    <i class="fa fa-university text-2xl text-njau-green mb-2"></i>
+                    <span class="text-gray-800">学院设置</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- 学校简介 -->
+        <div class="bg-white rounded-lg shadow-lg p-8 mb-10 transform transition-all hover:shadow-xl">
+            <h2 class="text-2xl font-bold text-njau-green mb-4">南京农业大学</h2>
+            <p class="text-gray-700 mb-4">
+                南京农业大学是一所以农业和生命科学为优势和特色的教育部直属全国重点大学，是国家"211工程"重点建设高校、
+                "985工程优势学科创新平台"和"双一流"建设高校。学校设有19个学院（部），拥有63个本科专业，
+                涵盖农学、理学、工学、经济学、管理学、文学、法学、艺术学等8个学科门类。
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 mt-6">
+                <span class="bg-njau-green text-white px-4 py-1 rounded-full text-sm">211工程</span>
+                <span class="bg-njau-green text-white px-4 py-1 rounded-full text-sm">985平台</span>
+                <span class="bg-njau-green text-white px-4 py-1 rounded-full text-sm">双一流</span>
+                <span class="bg-njau-green text-white px-4 py-1 rounded-full text-sm">教育部直属</span>
+            </div>
+        </div>
+        
+        <!-- 返回按钮 -->
+        <div>
+            <button onclick="history.back()" class="btn-njau bg-njau-green hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg flex items-center mx-auto">
+                <i class="fa fa-arrow-left mr-2"></i> 返回上一页
+            </button>
+            <a href="https://www.njau.edu.cn/" class="inline-block mt-4 text-njau-green hover:text-green-700 font-medium">
+                或前往学校首页 <i class="fa fa-external-link ml-1"></i>
+            </a>
+        </div>
+    </div>
+    
+    <!-- 页脚 -->
+    <footer class="mt-auto py-6 text-center text-gray-500 text-sm">
+        <p>© 2025 南京农业大学 版权所有</p>
+        <p class="mt-2">地址：南京市玄武区卫岗1号 | 邮编：210095</p>
+    </footer>
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <script>
+        // 初始化粒子背景
+        document.addEventListener('DOMContentLoaded', function() {
+            particlesJS('particles-js', {
+                "particles": {
+                    "number": {
+                        "value": 80,
+                        "density": {
+                            "enable": true,
+                            "value_area": 800
+                        }
+                    },
+                    "color": {
+                        "value": ["#006633", "#FFCC33", "#666666"]
+                    },
+                    "shape": {
+                        "type": ["circle", "triangle", "polygon"],
+                        "stroke": {
+                            "width": 0,
+                            "color": "#000000"
+                        },
+                        "polygon": {
+                            "nb_sides": 5
+                        }
+                    },
+                    "opacity": {
+                        "value": 0.5,
+                        "random": true,
+                        "anim": {
+                            "enable": true,
+                            "speed": 1,
+                            "opacity_min": 0.1,
+                            "sync": false
+                        }
+                    },
+                    "size": {
+                        "value": 5,
+                        "random": true,
+                        "anim": {
+                            "enable": true,
+                            "speed": 2,
+                            "size_min": 0.1,
+                            "sync": false
+                        }
+                    },
+                    "line_linked": {
+                        "enable": true,
+                        "distance": 150,
+                        "color": "#006633",
+                        "opacity": 0.2,
+                        "width": 1
+                    },
+                    "move": {
+                        "enable": true,
+                        "speed": 1,
+                        "direction": "none",
+                        "random": true,
+                        "straight": false,
+                        "out_mode": "out",
+                        "bounce": false,
+                        "attract": {
+                            "enable": false,
+                            "rotateX": 600,
+                            "rotateY": 1200
+                        }
+                    }
+                },
+                "interactivity": {
+                    "detect_on": "canvas",
+                    "events": {
+                        "onhover": {
+                            "enable": true,
+                            "mode": "grab"
+                        },
+                        "onclick": {
+                            "enable": true,
+                            "mode": "push"
+                        },
+                        "resize": true
+                    },
+                    "modes": {
+                        "grab": {
+                            "distance": 140,
+                            "line_linked": {
+                                "opacity": 0.5
+                            }
+                        },
+                        "push": {
+                            "particles_nb": 3
+                        }
+                    }
+                },
+                "retina_detect": true
+            });
+        });
+        
+        // 添加页面载入动画
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+        });
+    </script>
+</body>
+</html>
